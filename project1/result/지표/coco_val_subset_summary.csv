@@ -1,0 +1,9 @@
+model,mAP50_subset,mAP50-95_subset,Precision,Recall,imgsz,batch,inference_ms,save_dir,device,half
+yolo12n.pt,0.4789246063474264,0.32705764828410455,0.0,0.0,640,16,14.187342565879225,/home/alpaco/jws/runs/detect/val26,0,True
+yolov8n.pt,0.452132290433289,0.31163175266232995,0.0,0.0,640,16,0.8994717482943088,/home/alpaco/jws/runs/detect/val27,0,True
+yolov8s.pt,0.5692312664951339,0.3996277580568328,0.0,0.0,640,16,1.4343158050905913,/home/alpaco/jws/runs/detect/val28,0,True
+yolov8m.pt,0.6419601930317214,0.4648814422373462,0.0,0.0,640,16,2.505633728345856,/home/alpaco/jws/runs/detect/val29,0,True
+yolo12n_FT_openimage.pt,0.23420520803965653,0.16416928144054052,0.0,0.0,640,16,1.2112281347159295,/home/alpaco/jws/runs/detect/val30,0,True
+yolov8n_FT_openimage.pt,0.2353320531729647,0.16849444264053579,0.0,0.0,640,16,0.6557830976322293,/home/alpaco/jws/runs/detect/val31,0,True
+yolov8s_FT_openimage.pt,0.296816358136239,0.21093392190254134,0.0,0.0,640,16,1.000735563831404,/home/alpaco/jws/runs/detect/val32,0,True
+yolov8m_FT_openimage.pt,0.2634246185563856,0.19312903170319531,0.0,0.0,640,16,2.182648515701294,/home/alpaco/jws/runs/detect/val33,0,True

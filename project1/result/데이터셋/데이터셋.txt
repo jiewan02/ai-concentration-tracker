@@ -1,0 +1,8 @@
+usingphone
+	- https://universe.roboflow.com/yurals-pro/phone-using-detection-h0hzo/dataset/7
+	- https://universe.roboflow.com/phone-detection-hn1qk/phone-detection-20ctl/browse?queryText=&pageSize=50&startingIndex=0&browseQuery=true
+	- https://app.roboflow.com/ds/VWEbQiQNb7?key=9XcC7E0gjC
+face
+	- https://www.kaggle.com/datasets/lylmsc/wider-face-for-yolo-training
+cup, bottle, cellphone
+	- https://docs.ultralytics.com/ko/datasets/detect/open-images-v7/
